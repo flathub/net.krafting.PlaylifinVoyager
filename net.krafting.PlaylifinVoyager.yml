@@ -24,7 +24,7 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/Krafting/playlifin-voyager-gtk
-        tag: 1.7.0
-        commit: 48ab6e301da3a65a31b8547d4dfc3d6ba436d5a6
+        tag: 1.7.1
+        commit: 5d10636473aea2b28e300fab3c2896002d495055
         x-checker-data: {type: git, tag-pattern: '^([\d.]+)$'}
 
